@@ -73,6 +73,21 @@ body {
     background-size: 55px 55px;
   }
 
+  .tags{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 15px;
+    font-size: 12px;
+    border-radius: 20px;
+    transition: all 0.15s ease;
+  }
+
+  .tags:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+  }
+
 
   @keyframes wave {
     0% {

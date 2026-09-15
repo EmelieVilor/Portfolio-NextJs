@@ -59,43 +59,43 @@ export default function Skills() {
         <h2 className="mb-3 mt-5">Additional Areas</h2>
         <div className="flex flex-col items-center gap-3">
           <div className="flex flex-wrap gap-3 justify-center max-w-3xl">
-            <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+            <p className="tags bg-tags">
             Tailwind CSS
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             NodeJs
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             MySQL
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             MongoDB
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             Jira
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             Github Projects
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             YAML
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             Drupal
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             Wordpress
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             Service Design
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             Game Design
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             Technical Writing
           </p>
-          <p className="tags bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p className="tags bg-tags">
             Customer Service
           </p>
           </div>

@@ -18,9 +18,9 @@ export default function ProjectCard({
       onClick={onClick}
     >
       <h2>{project.title}</h2>
-      <div className="tags flex flex-wrap gap-2 mt-3 justify-center">
+      <div className="flex flex-wrap gap-2 mt-3 justify-center">
         {project.tags.map((tag) => (
-          <p key={tag} className="bg-tags py-2 px-5 rounded-3xl text-[12px]">
+          <p key={tag} className="tags bg-tags">
             {tag}
           </p>
         ))}
