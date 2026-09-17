@@ -87,6 +87,9 @@ export default function Skills() {
             Wordpress
           </p>
           <p className="tags bg-tags">
+            Shopify
+          </p>
+          <p className="tags bg-tags">
             Service Design
           </p>
           <p className="tags bg-tags">

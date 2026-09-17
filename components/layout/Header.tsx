@@ -23,12 +23,12 @@ export default function Header() {
           
         />
       </div>
-      <div className="flex flex-col gap-2 w-83 md:w-135 text-center md:text-left">
+      <div className="flex flex-col gap-2 w-83 md:w-120 text-center md:text-justify">
         <h1 className="lg:-mb-4 -mb-2 text-[42px] lg:text-[59px]">Emelie Vilör</h1>
         <h2 className="text-[20px]">Frontend developer & UX designer</h2>
         <div>
-          <p>Available for new opportunities to develop my knowledge.
-          Check out my previous projects or download my full CV below!</p>
+          <p className="">Open to new opportunities to create intuitive digital experiences where design and development meet.</p>
+          <p className="pt-3">Check out some of my selected projects or download my full CV below!</p>
         </div>
         <div className="flex flex-col md:flex-row gap-5 mt-4 justify-center items-center w-full lg:w-120">
           <a
