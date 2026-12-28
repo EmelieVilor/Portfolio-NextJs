@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono } from "next/font/google";
+import { Cherry_Bomb_One } from 'next/font/google';
+import { Fascinate } from 'next/font/google';
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -15,6 +17,18 @@ const IBMmono = IBM_Plex_Mono({
   subsets: ["latin"],
 });
 
+const cherryBomb = Cherry_Bomb_One({
+  weight: "400",
+  variable: "--font-cherry-bomb",
+  subsets: ['latin'],
+});
+
+const fascinate = Fascinate({
+  weight: "400",
+  variable: "--font-fascinate",
+  subsets: ['latin'],
+});
+
 export const metadata: Metadata = {
   title: "Emelie Vilör | Web Developer & UX Designer",
   description: "Portfolio for design and development projects.",
@@ -26,7 +40,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${IBMmono.variable} h-full antialiased`}>
+    <html lang="en" className={`${IBMmono.variable} ${cherryBomb.variable} ${fascinate.variable} h-full antialiased`}>
       <body className="bg-dark min-h-full pattern">
         <Navbar />
         <ProjectProvider>

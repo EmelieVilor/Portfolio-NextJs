@@ -21,7 +21,7 @@ export default function ProjectModal({
             className="w-5 h-5 close-modal text-xl hover:text-accent transition-all absolute top-4 right-4 cursor-pointer"
             onClick={onClose}
           />
-          <div className="tags flex flex-wrap gap-2 justify-center border-b-2 border-tags pb-5">
+          <div className="flex flex-wrap gap-2 justify-center border-b-2 border-tags pb-5">
             {project.tags.map((tag) => (
               <p
                 key={tag}
