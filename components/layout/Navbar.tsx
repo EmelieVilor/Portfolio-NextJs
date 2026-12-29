@@ -7,6 +7,10 @@ import {
   XMarkIcon
 } from "@heroicons/react/16/solid";
 
+// Slightly tilted, like the boxes on the CV page and in the skills section
+const contactStyle =
+  "bg-accent -rotate-2 text-center uppercase text-xs tracking-widest font-sans py-3 px-5 hover:bg-tags hover:text-accent transition-all";
+
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -51,7 +55,7 @@ export default function Navbar() {
           CV
         </Link>
         <Link
-          className="bg-accent uppercase text-xs tracking-widest font-sans py-3 px-5 rounded-3xl hover:bg-tags hover:text-accent transition-all"
+          className={contactStyle}
           href="/contact"
         >
           Contact Me!
@@ -82,7 +86,7 @@ export default function Navbar() {
           CV
         </Link>
         <Link
-          className="bg-accent uppercase text-xs tracking-widest font-sans py-3 px-5 rounded-3xl hover:bg-tags hover:text-accent transition-all"
+          className={contactStyle}
           href="/contact"
         >
           Contact Me!
