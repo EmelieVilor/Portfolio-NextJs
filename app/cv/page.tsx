@@ -13,7 +13,7 @@ export default function CV() {
         Combining a background in Interaction Design
       </h3>
       <h3 className="text-center">
-        with modern Frontend development and customer service.
+        with modern frontend development and customer service.
       </h3>
         <img
           src="/images/svg/Understreck.svg"
@@ -32,8 +32,8 @@ export default function CV() {
               <h3>2026 | UX Designer & Frontend Developer Intern</h3>
               <p className="mt-2">
                 Responsible for UX/UI design, frontend development and 
-                informational structure on two e-commerce websites. 
-                Tech stack includes Wordpress, Shopify, Figma etc. 
+                information architecture on two e-commerce websites. 
+                Tech stack includes WordPress, Shopify, Figma etc. 
               </p>
             </div>
             <div>
@@ -54,7 +54,7 @@ export default function CV() {
               <h3>2025-Ongoing | Lounge Host</h3>
               <p className="mt-2">
                 Responsible for maintaining a premium environment at the SJ
-                Lounge at Malmö central station. Includes food service, managing
+                Lounge at Malmö Central Station. Includes food service, managing
                 rebookings and assisting at the train platform.
               </p>
             </div>
@@ -73,7 +73,7 @@ export default function CV() {
               <h3 className="font-sans uppercase text-sm tracking-[2.5]">
                 Trafikverket
               </h3>
-              <h3>2020-2023 | Traffic Informer</h3>
+              <h3>2020-2023 | Traffic Information Officer</h3>
               <p className="mt-2">
                 Managed real-time traffic data using complex digital management
                 systems to provide passenger information through digital signage
@@ -86,7 +86,7 @@ export default function CV() {
               </h3>
               <h3>2020 | Master Thesis</h3>
               <p className="mt-2">
-                Designed a web prototype aimed to facilitate corporate
+                Designed a web prototype aimed at facilitating corporate
                 collaboration for industrial symbiosis in Malmö.
               </p>
             </div>
@@ -133,7 +133,7 @@ export default function CV() {
               </h3>
               <h3>2014-2017 | Malmö University</h3>
               <p className="mt-2">
-                Practical education with focus on the design process and how to
+                Practical education with a focus on the design process and how to
                 create intuitive user flows. Achieved through developing design
                 concepts and prototypes by using design methodology and
                 iterative evaluation.
@@ -143,7 +143,7 @@ export default function CV() {
               <h3 className="font-sans uppercase text-sm tracking-[2.5]">
                 Graphic Design
               </h3>
-              <h3>2006-2009 | Gymnasium</h3>
+              <h3>2006-2009 | Upper secondary school</h3>
             </div>
           </div>
         </div>

@@ -30,8 +30,7 @@ export default function About() {
             ways since high school, and completed my master's degree in
             Interaction Design in 2020. <br />
             <br />
-            Now, I am expanding my knowledge further by studying Frontend
-            development. As a Frontend developer with a background in
+            I recently completed my studies in frontend development. As a frontend developer with a background in
             Interaction Design, I strive to write scalable code and create
             interfaces that meet the users’ needs. With my deep understanding of
             the design process, I can easily translate design sketches into
@@ -39,8 +38,8 @@ export default function About() {
             design and web development is the ability to design and build useful
             products and services that can inspire behavioral change. <br />
             <br />
-            Based in Malmö, Sweden where I live with my
-            wife and our two children. In my spare time I like to meet with
+            I am based in Malmö, Sweden, where I live with my
+            wife and our two children. In my spare time, I like to meet with
             friends and family, play board games or go swimming.
           </p>
           <img

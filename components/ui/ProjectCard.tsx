@@ -1,60 +1,67 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import type { Project } from "@/types/ProjectType";
-import { ArrowDownOnSquareIcon } from "@heroicons/react/16/solid";
 
 export default function ProjectCard({
   project,
-  onClick,
+  reversed = false,
 }: {
   project: Project;
-  onClick: () => void;
+  reversed?: boolean;
 }) {
+  const { featured } = project;
+  const href = `/projects/${project.slug}`;
+
   return (
     <div
-      className="ProjectCard bg-lighter w-90 p-5 flex flex-col items-center h-full cursor-pointer hover:scale-102 transition-all"
-      onClick={onClick}
+      className={`ProjectCard flex flex-col ${
+        featured
+          ? `gap-7 lg:gap-14 lg:items-center ${reversed ? "lg:flex-row-reverse" : "lg:flex-row"}`
+          : "gap-5"
+      }`}
     >
-      <h2>{project.title}</h2>
-      <div className="flex flex-wrap gap-2 mt-3 justify-center">
-        {project.tags.map((tag) => (
-          <p key={tag} className="tags bg-tags">
-            {tag}
-          </p>
-        ))}
-      </div>
-      <Image
-        width={300}
-        height={300}
-        src={project.img}
-        alt="Emelie_profile_picture"
-        style={{ height: "auto" }}
-      />
-      <div className="flex flex-col gap-3">
+      <Link
+        href={href}
+        aria-hidden
+        tabIndex={-1}
+        className={featured ? "block w-full lg:w-3/5 shrink-0" : "block relative w-full aspect-7/4"}
+      >
+        {featured ? (
+          <Image
+            width={1600}
+            height={929}
+            sizes="(min-width: 1024px) 690px, 100vw"
+            src={project.img}
+            alt=""
+            className="w-full h-auto"
+          />
+        ) : (
+          <Image
+            fill
+            sizes="(min-width: 768px) 545px, 100vw"
+            src={project.img}
+            alt=""
+            className="object-contain object-left-bottom"
+          />
+        )}
+      </Link>
+      <div className="flex flex-col gap-3 items-start">
+        <h2>{project.title}</h2>
+        <p>{project.summary}</p>
+        <div className="flex flex-wrap gap-2">
+          {project.tags.map((tag) => (
+            <p key={tag} className="tags bg-tags">
+              {tag}
+            </p>
+          ))}
+        </div>
         <Link
-          className="flex gap-3 items-center bg-lighter w-70 justify-center uppercase text-xs tracking-widest font-sans py-3 px-5 border-2 border-accent hover:bg-accent hover:text-dark transition-all"
-          href="/"
+          href={href}
+          aria-label={`Read about the project ${project.title}`}
+          className="mt-2 text-[14px] underline underline-offset-6 decoration-2 decoration-accent hover:text-accent transition-all"
         >
-          Read More{" "}
+          Read about the project
         </Link>
-        {project.githublink && (
-          <Link
-            className="flex gap-2 items-center bg-accent w-70 justify-center uppercase text-xs tracking-widest font-sans py-3 px-5 border-2 border-accent hover:text-dark hover:bg-accent transition-all"
-            href={project.githublink}
-          >
-            GitHub <FontAwesomeIcon className="text-md" icon={faGithub} />
-          </Link>
-        )}
-        {project.downloadlink && (
-          <Link
-            className="flex gap-2 items-center bg-accent w-70 justify-center uppercase text-xs tracking-widest font-sans py-3 px-5 border-2 border-accent hover:text-dark hover:bg-accent transition-all"
-            href={project.downloadlink}
-          >
-            Download <ArrowDownOnSquareIcon className="w-4 h-4" />
-          </Link>
-        )}
       </div>
     </div>
   );

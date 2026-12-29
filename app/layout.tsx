@@ -6,10 +6,17 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { ProjectProvider } from "@/hooks/ProjectContext";
+import { Londrina_Solid } from 'next/font/google';
 
 import { config } from '@fortawesome/fontawesome-svg-core'
 import '@fortawesome/fontawesome-svg-core/styles.css'
 config.autoAddCss = false
+
+const fascinate = Londrina_Solid({
+  weight: "900",
+  variable: "--font-fascinate",
+  subsets: ['latin'],
+});
 
 const IBMmono = IBM_Plex_Mono({
   weight: ["400", "500", "700"],
@@ -23,11 +30,11 @@ const cherryBomb = Cherry_Bomb_One({
   subsets: ['latin'],
 });
 
-const fascinate = Fascinate({
-  weight: "400",
-  variable: "--font-fascinate",
-  subsets: ['latin'],
-});
+// const fascinate = Fascinate({
+//   weight: "400",
+//   variable: "--font-fascinate",
+//   subsets: ['latin'],
+// });
 
 export const metadata: Metadata = {
   title: "Emelie Vilör | Web Developer & UX Designer",
@@ -40,7 +47,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${IBMmono.variable} ${cherryBomb.variable} ${fascinate.variable} h-full antialiased`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${IBMmono.variable} ${cherryBomb.variable} ${fascinate.variable} h-full antialiased`}>
       <body className="bg-dark min-h-full pattern">
         <Navbar />
         <ProjectProvider>

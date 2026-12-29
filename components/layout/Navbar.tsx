@@ -59,7 +59,10 @@ export default function Navbar() {
       </div>
 
 { isMenuOpen && (
-      <div className="lg:hidden flex flex-col gap-5 justify-center bg-dark p-5 absolute top-18 right-8 z-10">
+      <div
+        className="lg:hidden flex flex-col gap-5 justify-center bg-dark p-5 absolute top-18 right-8 z-10"
+        onClick={() => setIsMenuOpen(false)}
+      >
         <Link
           className="uppercase text-xs tracking-widest font-sans hover:text-accent transition-all border-b-2 border-tags text-center"
           href="/"
